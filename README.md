@@ -18,7 +18,7 @@ The dataset contains information about:
 - Order Items
 - Payments
 
-**Dataset Source:** [Add your Kaggle dataset link here]
+**Dataset Source:** [https://www.kaggle.com/datasets/shiyalkishan01/indian-e-commerce-sales-and-customer-analytics]
 
 ## Database Schema
 The project uses MySQL with the following tables:
